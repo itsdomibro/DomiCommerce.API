@@ -1,0 +1,6 @@
+@DomiCommerce.API_HostAddress = http://localhost:5282
+
+GET {{DomiCommerce.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
