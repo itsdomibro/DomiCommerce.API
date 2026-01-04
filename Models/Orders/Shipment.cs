@@ -1,6 +1,6 @@
 ﻿using DomiCommerce.API.Enums;
 
-namespace DomiCommerce.API.Models.Orders
+namespace DomiCommerce.API.Models
 {
     public class Shipment
     {

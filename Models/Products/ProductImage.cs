@@ -1,8 +1,8 @@
-﻿namespace DomiCommerce.API.Models.Products
+﻿namespace DomiCommerce.API.Models
 {
     public class ProductImage
     {
-        public Guid ImageId { get; set; }
+        public Guid ProductImageId { get; set; }
 
         public Guid ProductId { get; set; }
         public Product Product { get; set; }

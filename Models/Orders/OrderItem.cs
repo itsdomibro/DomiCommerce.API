@@ -1,10 +1,9 @@
-﻿using DomiCommerce.API.Models.Products;
-
-namespace DomiCommerce.API.Models.Orders
+﻿
+namespace DomiCommerce.API.Models
 {
     public class OrderItem
     {
-        public Guid ItemId { get; set; }
+        public Guid OrderItemId { get; set; }
 
         public Guid OrderId { get; set; }
         public Order Order { get; set; }

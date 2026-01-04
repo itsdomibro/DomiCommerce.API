@@ -1,6 +1,6 @@
 ﻿using DomiCommerce.API.Enums;
 
-namespace DomiCommerce.API.Models.Products
+namespace DomiCommerce.API.Models
 {
     public class Coupon
     {

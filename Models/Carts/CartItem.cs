@@ -1,10 +1,9 @@
-﻿using DomiCommerce.API.Models.Products;
-
-namespace DomiCommerce.API.Models.Carts
+﻿
+namespace DomiCommerce.API.Models
 {
     public class CartItem
     {
-        public Guid ItemId { get; set; }
+        public Guid CartItemId { get; set; }
 
         public Guid CartId { get; set; }
         public Cart Cart { get; set; }

@@ -1,11 +1,11 @@
-﻿namespace DomiCommerce.API.Models.User
+﻿namespace DomiCommerce.API.Models
 {
     public class Address
     {
         public Guid AddressId { get; set; }
 
-        public string UserId { get; set; }
-        public ApplicationUser User { get; set; }
+        public string ApplicationUserId { get; set; }
+        public ApplicationUser ApplicationUser { get; set; }
 
         public string RecipientName { get; set; }
         public string PhoneNumber { get; set; }

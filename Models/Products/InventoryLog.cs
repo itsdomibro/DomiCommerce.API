@@ -1,8 +1,8 @@
-﻿namespace DomiCommerce.API.Models.Products
+﻿namespace DomiCommerce.API.Models
 {
     public class InventoryLog
     {
-        public Guid LogId { get; set; }
+        public Guid InventoryLogId { get; set; }
 
         public Guid ProductId { get; set; }
         public Product Product { get; set; }

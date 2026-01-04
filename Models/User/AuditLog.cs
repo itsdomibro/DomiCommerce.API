@@ -1,11 +1,11 @@
-﻿namespace DomiCommerce.API.Models.User
+﻿namespace DomiCommerce.API.Models
 {
     public class AuditLog
     {
-        public Guid LogId { get; set; }
+        public Guid AuditLogId { get; set; }
 
-        public string UserId { get; set; }
-        public ApplicationUser User { get; set; }
+        public string ApplicationUserId { get; set; }
+        public ApplicationUser ApplicationUser { get; set; }
 
         public string Action { get; set; }
 

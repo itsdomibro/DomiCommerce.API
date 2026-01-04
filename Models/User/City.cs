@@ -1,4 +1,4 @@
-﻿namespace DomiCommerce.API.Models.User
+﻿namespace DomiCommerce.API.Models
 {
     public class City
     {
@@ -8,5 +8,7 @@
         public Province Province { get; set; }
 
         public string Name { get; set; }
+
+        public ICollection<Address> Addresses { get; set; } = new List<Address>();
     }
 }

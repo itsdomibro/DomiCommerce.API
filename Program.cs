@@ -1,3 +1,4 @@
+using DomiCommerce.API.Data;
 using Microsoft.EntityFrameworkCore;
 
 namespace DomiCommerce.API
